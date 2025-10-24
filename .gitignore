@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+chatbot-venv/
+venv/
+ENV/
+env/
+
+# Environment variables and secrets
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Codeium
+.codeium/
+
+# Ollama
+.ollama/
+
+# SSH keys
+.ssh/
+
+# Windsurf
+.windsurf-server/
+
+# Cache
+.cache/
+
+# Bash history
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.sudo_as_admin_successful
+.gitconfig
