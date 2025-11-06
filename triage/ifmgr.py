@@ -23,7 +23,8 @@ class IfmgrTriageSession(TriageSession):
                 "Example:\n"
                 "Component: IFMGR\n"
                 "Issue summary: bond interface issue\n"
-                "Issue details: Bond interface is oper-down after configuration\n"
+                "Issue details: Bond interface is oper-down after configuration\n\n"
+                "_Type QUIT at any time to exit this triage session._"
             )
             self.step += 1
             return template
@@ -252,7 +253,7 @@ class IfmgrTriageSession(TriageSession):
                 self.answers['command_outputs'] = []
             self.answers['command_outputs'].append(message)
             print(self.answers['command_outputs'])
-            return "Output received. Type 'done' when you've provided all the information, or paste more outputs."
+            return "Output received. Type 'ANALYZE' when you've provided all the information, or paste more outputs."
 
     def generate_report(self):
         """Generate JIRA report with all collected information"""
